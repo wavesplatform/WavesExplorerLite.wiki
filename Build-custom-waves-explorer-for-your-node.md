@@ -9,7 +9,7 @@ npm install gulp gulp-cli bower
 npm install
 ```
 
-Change the settings of any network (for example node address for testnet) in a file src/js/config.testnet.js
+Change the settings of any network (for example node address for testnet) in a file [src/js/config.testnet.js](https://github.com/wavesplatform/WavesExplorerLite/blob/master/src/js/config.testnet.js)
 
 Then build a distribution with
 
