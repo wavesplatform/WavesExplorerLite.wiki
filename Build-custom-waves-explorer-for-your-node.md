@@ -15,4 +15,8 @@ Then build a distribution with
 
 ```gulp distr```
 
-the compiled distribution will be in the folder `./distr/testnet`. You can open `./distr/testnet/index.html` in your browser and enjoy!
+the compiled distribution will be in the folder `./distr/testnet`. You can start local server using 
+
+```node server.js```
+
+then open `http://localhost:3000` in your browser and enjoy!
